@@ -1,0 +1,1754 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20261.26.0410.0924                               -->
+<workbook original-version='18.1' source-build='2026.1.1 (20261.26.0410.0924)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <_.fcp.DashboardRoundedCorners.true...DashboardRoundedCorners />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='Warehouse_and_Retail_Sales (1)' inline='true' name='federated.1pf43y61igrkk51frkkld0cvy8a9' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Warehouse_and_Retail_Sales (1)' name='textscan.0lalaei12ujrvz0zinh781o5pdua'>
+            <connection class='textscan' directory='C:/Users/sowmi/OneDrive/Documents' filename='Warehouse_and_Retail_Sales (1).csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0lalaei12ujrvz0zinh781o5pdua' name='Warehouse_and_Retail_Sales (1).csv' table='[Warehouse_and_Retail_Sales (1)#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+            <column datatype='integer' name='YEAR' ordinal='0' />
+            <column datatype='integer' name='MONTH' ordinal='1' />
+            <column datatype='string' name='SUPPLIER' ordinal='2' />
+            <column datatype='integer' name='ITEM CODE' ordinal='3' />
+            <column datatype='string' name='ITEM DESCRIPTION' ordinal='4' />
+            <column datatype='string' name='ITEM TYPE' ordinal='5' />
+            <column datatype='real' name='RETAIL SALES' ordinal='6' />
+            <column datatype='real' name='RETAIL TRANSFERS' ordinal='7' />
+            <column datatype='real' name='WAREHOUSE SALES' ordinal='8' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Warehouse_and_Retail_Sales (1).csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_GB&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;₹&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_IN&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>YEAR</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[YEAR]</local-name>
+            <parent-name>[Warehouse_and_Retail_Sales (1).csv]</parent-name>
+            <remote-alias>YEAR</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Warehouse_and_Retail_Sales (1).csv_95CC5AE5B4C7483DA949EA706CF16B8A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>MONTH</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[MONTH]</local-name>
+            <parent-name>[Warehouse_and_Retail_Sales (1).csv]</parent-name>
+            <remote-alias>MONTH</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Warehouse_and_Retail_Sales (1).csv_95CC5AE5B4C7483DA949EA706CF16B8A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>SUPPLIER</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[SUPPLIER]</local-name>
+            <parent-name>[Warehouse_and_Retail_Sales (1).csv]</parent-name>
+            <remote-alias>SUPPLIER</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Warehouse_and_Retail_Sales (1).csv_95CC5AE5B4C7483DA949EA706CF16B8A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ITEM CODE</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[ITEM CODE]</local-name>
+            <parent-name>[Warehouse_and_Retail_Sales (1).csv]</parent-name>
+            <remote-alias>ITEM CODE</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Warehouse_and_Retail_Sales (1).csv_95CC5AE5B4C7483DA949EA706CF16B8A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ITEM DESCRIPTION</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[ITEM DESCRIPTION]</local-name>
+            <parent-name>[Warehouse_and_Retail_Sales (1).csv]</parent-name>
+            <remote-alias>ITEM DESCRIPTION</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Warehouse_and_Retail_Sales (1).csv_95CC5AE5B4C7483DA949EA706CF16B8A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>ITEM TYPE</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[ITEM TYPE]</local-name>
+            <parent-name>[Warehouse_and_Retail_Sales (1).csv]</parent-name>
+            <remote-alias>ITEM TYPE</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RGB' />
+            <object-id>[Warehouse_and_Retail_Sales (1).csv_95CC5AE5B4C7483DA949EA706CF16B8A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RETAIL SALES</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[RETAIL SALES]</local-name>
+            <parent-name>[Warehouse_and_Retail_Sales (1).csv]</parent-name>
+            <remote-alias>RETAIL SALES</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Warehouse_and_Retail_Sales (1).csv_95CC5AE5B4C7483DA949EA706CF16B8A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>RETAIL TRANSFERS</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[RETAIL TRANSFERS]</local-name>
+            <parent-name>[Warehouse_and_Retail_Sales (1).csv]</parent-name>
+            <remote-alias>RETAIL TRANSFERS</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Warehouse_and_Retail_Sales (1).csv_95CC5AE5B4C7483DA949EA706CF16B8A]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>WAREHOUSE SALES</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[WAREHOUSE SALES]</local-name>
+            <parent-name>[Warehouse_and_Retail_Sales (1).csv]</parent-name>
+            <remote-alias>WAREHOUSE SALES</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Warehouse_and_Retail_Sales (1).csv_95CC5AE5B4C7483DA949EA706CF16B8A]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Item Code' datatype='integer' name='[ITEM CODE]' role='dimension' type='ordinal' />
+      <column caption='Item Description' datatype='string' name='[ITEM DESCRIPTION]' role='dimension' type='nominal' />
+      <column caption='Item Type' datatype='string' name='[ITEM TYPE]' role='dimension' type='nominal' />
+      <column caption='Month' datatype='integer' name='[MONTH]' role='dimension' type='quantitative' />
+      <column caption='Retail Sales' datatype='real' name='[RETAIL SALES]' role='measure' type='quantitative' />
+      <column caption='Retail Transfers' datatype='real' name='[RETAIL TRANSFERS]' role='measure' type='quantitative' />
+      <column caption='Supplier' datatype='string' name='[SUPPLIER]' role='dimension' type='nominal' />
+      <column caption='Warehouse Sales' datatype='real' name='[WAREHOUSE SALES]' role='measure' type='quantitative' />
+      <column caption='Year' datatype='integer' name='[YEAR]' role='dimension' type='quantitative' />
+      <column caption='Warehouse_and_Retail_Sales (1).csv' datatype='table' name='[__tableau_internal_object_id__].[Warehouse_and_Retail_Sales (1).csv_95CC5AE5B4C7483DA949EA706CF16B8A]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/sowmi/AppData/Local/Temp/TableauTemp/#TableauTemp_1xfy0lv0puzppk1d5ecrn09o0gr7.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='05/21/2026 11:15:50 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>YEAR</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[YEAR]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>YEAR</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Warehouse_and_Retail_Sales (1).csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Warehouse_and_Retail_Sales (1).csv_95CC5AE5B4C7483DA949EA706CF16B8A]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>MONTH</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[MONTH]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>MONTH</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Warehouse_and_Retail_Sales (1).csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>12</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Warehouse_and_Retail_Sales (1).csv_95CC5AE5B4C7483DA949EA706CF16B8A]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>SUPPLIER</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[SUPPLIER]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>SUPPLIER</remote-alias>
+              <ordinal>2</ordinal>
+              <family>Warehouse_and_Retail_Sales (1).csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>729</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Warehouse_and_Retail_Sales (1).csv_95CC5AE5B4C7483DA949EA706CF16B8A]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ITEM CODE</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[ITEM CODE]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ITEM CODE</remote-alias>
+              <ordinal>3</ordinal>
+              <family>Warehouse_and_Retail_Sales (1).csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>82258</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Warehouse_and_Retail_Sales (1).csv_95CC5AE5B4C7483DA949EA706CF16B8A]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ITEM DESCRIPTION</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[ITEM DESCRIPTION]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ITEM DESCRIPTION</remote-alias>
+              <ordinal>4</ordinal>
+              <family>Warehouse_and_Retail_Sales (1).csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>84660</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Warehouse_and_Retail_Sales (1).csv_95CC5AE5B4C7483DA949EA706CF16B8A]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>ITEM TYPE</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[ITEM TYPE]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>ITEM TYPE</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Warehouse_and_Retail_Sales (1).csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>12</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RGB' />
+              <object-id>[Warehouse_and_Retail_Sales (1).csv_95CC5AE5B4C7483DA949EA706CF16B8A]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>RETAIL SALES</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[RETAIL SALES]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>RETAIL SALES</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Warehouse_and_Retail_Sales (1).csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>9025</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Warehouse_and_Retail_Sales (1).csv_95CC5AE5B4C7483DA949EA706CF16B8A]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>RETAIL TRANSFERS</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[RETAIL TRANSFERS]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>RETAIL TRANSFERS</remote-alias>
+              <ordinal>7</ordinal>
+              <family>Warehouse_and_Retail_Sales (1).csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>876</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Warehouse_and_Retail_Sales (1).csv_95CC5AE5B4C7483DA949EA706CF16B8A]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>WAREHOUSE SALES</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[WAREHOUSE SALES]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>WAREHOUSE SALES</remote-alias>
+              <ordinal>8</ordinal>
+              <family>Warehouse_and_Retail_Sales (1).csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1921</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Warehouse_and_Retail_Sales (1).csv_95CC5AE5B4C7483DA949EA706CF16B8A]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;India&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Warehouse_and_Retail_Sales (1).csv' id='Warehouse_and_Retail_Sales (1).csv_95CC5AE5B4C7483DA949EA706CF16B8A'>
+            <properties context=''>
+              <relation connection='textscan.0lalaei12ujrvz0zinh781o5pdua' name='Warehouse_and_Retail_Sales (1).csv' table='[Warehouse_and_Retail_Sales (1)#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_IN' separator=','>
+                  <column datatype='integer' name='YEAR' ordinal='0' />
+                  <column datatype='integer' name='MONTH' ordinal='1' />
+                  <column datatype='string' name='SUPPLIER' ordinal='2' />
+                  <column datatype='integer' name='ITEM CODE' ordinal='3' />
+                  <column datatype='string' name='ITEM DESCRIPTION' ordinal='4' />
+                  <column datatype='string' name='ITEM TYPE' ordinal='5' />
+                  <column datatype='real' name='RETAIL SALES' ordinal='6' />
+                  <column datatype='real' name='RETAIL TRANSFERS' ordinal='7' />
+                  <column datatype='real' name='WAREHOUSE SALES' ordinal='8' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Sheet 1'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontcolor='#000000' fontsize='10'>SUPPLIER WISE RETAIL SALES</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Warehouse_and_Retail_Sales (1)' name='federated.1pf43y61igrkk51frkkld0cvy8a9' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1pf43y61igrkk51frkkld0cvy8a9'>
+            <column caption='Retail Sales' datatype='real' name='[RETAIL SALES]' role='measure' type='quantitative' />
+            <column caption='Supplier' datatype='string' name='[SUPPLIER]' role='dimension' type='nominal' />
+            <column-instance column='[SUPPLIER]' derivation='None' name='[none:SUPPLIER:nk]' pivot='key' type='nominal' />
+            <column-instance column='[RETAIL SALES]' derivation='Sum' name='[sum:RETAIL SALES:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1pf43y61igrkk51frkkld0cvy8a9].[none:SUPPLIER:nk]'>
+            <groupfilter count='10' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='SUM([RETAIL SALES])' function='order' user:ui-marker='order'>
+                <groupfilter function='union' user:ui-domain='database' user:ui-enumeration='inclusive' user:ui-marker='enumerate'>
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;8 VINI INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;A HARDY USA LTD&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;A I G WINE &amp; SPIRITS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;A VINTNERS SELECTIONS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;A&amp;E INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;A&amp;W BORDERS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;ADAMBA IMPORTS INTL&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;AIKO IMPORTERS INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;ALLAGASH BREWING COMPANY&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;ALLIED IMPORTERS USA LTD&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;ALTITUDE SPIRITS INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;AMERICAN BEVERAGE CORPORATION&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;AMERICAN BEVERAGE MARKETERS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;AMERICAN FIDELITY TRADING&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;AMERICAN VINTAGE BEVERAGE INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;ANHEUSER BUSCH INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;ARCHER ROOSE LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;AREL GROUP WINE &amp; SPIRITS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;ARIS A ZISSIS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;ARTISANS &amp; VINES LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;ASAHI BEER USA INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;ATLANTIC WINE &amp; SPIRITS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;ATLAS BREW WORKS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;AW DIRECT LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;AZABU DISTILLING CO LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;AZIZ SHAFI TANNIC TONGUE&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;BACARDI USA INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;BACCHUS IMPORTERS LTD&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;BACKUP BEVERAGE&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;BANFI PRODUCTS CORP&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;BANVILLE &amp; JONES WINE MERCHANTS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;BARON FRANCOIS LTD&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;BARREL ONE INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;BASIGNANI WINERY&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;BASQUE BAR LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;BBL INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;BINDING BRAUEREI USA INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;BITTERMILK LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;BLACK ANKLE VINEYARDS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;BOLD ROCK PARTNERS LP&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;BOND DISTRIBUTING CO&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;BOORDY VINEYARDS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;BORVIN BEVERAGE&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;BOSTON BEER CORPORATION&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;BOUTIQUE VINEYARDS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;BREWDOG BREWING COMPANY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;BRONCO WINE COMPANY&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;BROOKEVILLE BREWING LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;BROWN-FORMAN BEVERAGES WORLDWIDE&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;BUCK DISTRIBUTING COMPANY INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;BULLSHINE DISTILLERY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;C MONDAVI &amp; SONS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;CABERNET CORPORATION&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;CALVERT BREWING COMPANY&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;CAMPARI AMERICA LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;CANTINIERE IMPORTS &amp; DISTRIBUTING INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;CAPE STARZ WINE LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;CARROLL CREEK WHISKEY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;CASA CHIRICO LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;CASTLE BRANDS USA CORP&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;CELICAR LLC DBA TWIN VALLEY DISTILLERS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;CHADDSFORD WINERY LTD&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;CHARLES JACQUIN ET CIE INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;CHARM CITY BEVERAGE LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;CHASSEUR WINE LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;CHATEAU DIANA LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;CHEERS DISTRIBUTING INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;CHEF SOUS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;CHEVAL QUANCARD&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;CITIZENS BREWING LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;CLASSIC WINE IMPORTS INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;CLASSIC WINE IMPORTS INC DBA VISION WINE&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;CLIPPER CITY BREWING CO&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;COASTAL BREWING COMPANY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;COMETE WINES LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;CONSTANTINE WINES INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;CONSTELLATION BRANDS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;COPPER CANE LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;CRAFT BREW ALLIANCE INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;CRAFT WINE &amp; SPIRITS OF MARYLAND LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;CROOK &amp; MARKER LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;CROWN IMPORTS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;D&apos;AQUINO ITALIAN IMPORTING CO INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;DANGEROUS WINE GROUP LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;DC BRAU BREWING LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;DCD ENTERPRISES LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;Default&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;DELICATO FAMILY VINEYARDS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;DELMAR BREWING COMPANY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;DESCHUTES BREWERY INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;DEUTSCH FAMILY WINE &amp; SPIRITS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;DIAGEO NORTH AMERICA INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;DIONYSOS IMPORTS INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;DISARONNO INTERNATIONAL LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;DISTRICT CIDER COMPANY INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;DMV DISTRIBUTING LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;DOGFISH HEAD CRAFT BREWERY&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;DOGFISH HEAD CRAFT BREWERY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;DOGFISH HEAD DISTILLERY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;DOMAINE SELECT WINE &amp; SPIRITS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;DON SEBASTIANI &amp; SONS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;DOPS INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;DRAGON DISTILLERY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;DREYFUS ASHBY INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;DUCKHORN WINE COMPANY&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;DUCLAW BREWERY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;DUGGANS DISTILLERS PROD&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;DUVEL MOORTGAT USA LTD&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;E &amp; J GALLO WINERY&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;E M D SALES INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;EASTERN LIQUOR DISTRIBUTORS INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;ELITE WINES IMPORTS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;ELK RUN VINEYARDS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;EVEREST SPIRITS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;EXCELSIOR WINE COMPANY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;FAR NIENTE WINERY INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;FAROPIAN SPIRITS LTD&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;FERRARI CARANO WINERY&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;FETZER VINEYARDS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;FIFTH GENERATION INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;FILIBUSTER BARRELS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;FIOR DI SOLE LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;FIORE WINERY&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;FIVE GRAPES LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;FLAVOR SEEKERS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;FLYING DOG BREWERY LLLP&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;FN CELLARS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;FOLEY FAMILY WINES INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;FOWLES WINE USA INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;FRANCIS COPPOLA WINERY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;FRANK LIN MD&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;FREDERICK P WINNER LTD&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;FREDERICK WILDMAN &amp; SONS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;FREE RUN WINE MERCHANTS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;FREELANCE WINES LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;FREIXENET MIONETTO USA INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;FREIXENET USA&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;FRITZ IMPORTS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;FRONT PORCH MICRO WINERY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;FRUIT OF THE VINES INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;FX MATT BREWING CO&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;G GAUTHIER CELLARS INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;GAMBRINUS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;GATOR RON&apos;S LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;GEORGIAN HOUSE OF GREATER WASHINGTON&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;GF WINES, LLC DBA GARY FARRELL WINERY&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;GJS SALES INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;GLOBAL OCEAN AND AIR CARGO SERVICES&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;GOOSE RIDGE LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;GRAIL POINT BREWERY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;GRAND ENCLOS DU CHATEAU DE CERONS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;GRAPES &amp; BARLEY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;GRAPES OF SPAIN INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;GROTH VINEYARDS &amp; WINERY&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;HAMCO DC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;HARVEST IMPORTING LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;HEAVEN HILL DISTILLERIES INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;HEIMBUCH ESTATE VINEYARDS AND WINERY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;HEINEKEN USA&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;HOME BREW MART INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;HONIG VINEYARD AND WINERY&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;HOTALING &amp; CO LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;HOUTON PURVEYORS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;HUB WINE CORPORATION&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;IMPERO WINE DISTRIBUTORS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;IMPERO WINE DISTRIBUTORS VIRGINIA INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;INFINIUM SPIRITS INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;INTERBALT PRODUCTS CORP&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;INTERNATIONAL CELLARS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;INTERNATIONAL SPIRITS &amp; WINES LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;J LOHR WINERY&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;JACK POUST &amp; COMPANY INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;JACKSON FAMILY ENTERPRISES INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;JIM BEAM BRANDS CO&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;JOHN GIVEN WINES INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;JORDAN VINEYARD&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;JOS VICTORI WINES&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;KAHN PAPER COMPANY INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;KATCEF BROTHERS INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;KING ESTATE WINERY&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;KLEIN FAMILY VINTNERS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;KOBRAND CORPORATION&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;KYSELA PERE ET FILS LTD&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;LA ISLA CORPORATION&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;LABATT USA OPERATING CO LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;LAIRD AND COMPANY&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;LANTERNA DISTRIBUTORS INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;LAPHAM SALES &amp; MARKETING DBA LAPHAM&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;LATITUDE BEVERAGE COMPANY&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;LCF WINE COMPANY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;LEGACY PARTNERS DISTRIBUTION LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;LEGENDS LTD&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;LINNE CALODO INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;LION NATHAN USA INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;LOOK VODKA LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;LUNEAU USA INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;LUXCO SPIRITED BRANDS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;LYON DISTILLING COMPANY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;MACCHU PISCO LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;MACK &amp; SCHUHLE INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;MADIDUS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;MAISON JOMERE LTD&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;MARK ANTHONY BRANDS INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;MARKERS EDGE LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;MARQUEE SELECTIONS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;MASS BAY BREWING CO&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;MAST-JAEGERMEISTER US INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;MCNEILL INDEPENDENT SPIRIT CREATORS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;MEIOMI&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;MERRYVALE VINEYARDS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;MESOZOIC TECHNOLOGIES LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;MEXCOR INTERNATIONAL&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;MHW LTD&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;MICHAEL R DOWNEY SELECTIONS INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;MILLER BREWING COMPANY&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;MOET HENNESSY USA&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;MONDO VINO&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;MONOCACY BREWING CO LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;MONSIEUR TOUTON SELECTION&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;MONTEBELLO BRANDS INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;MOUNT DEFIANCE CIDERY &amp; DISTILLERY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;NARRAGANSETT BREWING COMPANY&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;NEGUS BREWING COMPANY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;NEW BELGIUM BREWING INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;NEW PARROTT &amp; CO&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;NEXTERRA WINE COMPANY&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;NICE LEGS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;NICHE IMPORTERS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;NICKOLAS IMPORTS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;NIEBAUM COPPOLA ESTATE WINERY LP&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;NOBLE VINTNERS INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;NORTH LOCK LLC DBA PORT CITY BREWING CO&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;NOVELTY MD INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;O&apos;NEILL BEVERAGES CO LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;OCEAN CITY BREWING CO LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;OENOS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;OHMRONE WINE AND LIQUOR LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;ONE EIGHT DISTILLING LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;ONE TRUE VINE&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;OPICI FAMILY DISTRIBUTING OF MD&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;OREGON BREWING COMPANY&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;ORGANIC VINTNERS INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;OSLO ENTERPRISE&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;PABST BREWING CO&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;PACIFIC RIM WINEMAKERS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;PALM BAY IMPORTS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;PAMPA BEVERAGES LLC DBA TRANSNATIONAL SU&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;PARAGON VINEYARD CO INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;PARALLEL WORLD BREWING COMPANY&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;PARK STREET IMPORTS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;PATERNO IMPORTS LTD&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;PERNOD RICARD USA LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;PHILLIPS FARMS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;PIPE CREEK WINES LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;PLATA WINE PARTNERS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;PLUME RIDGE IRREVOCABLE TRUST&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;POTOMAC SELECTIONS INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;PRECEPT BRANDS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;PREMIUM DISTRIBUTORS INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;PREMIUM DISTRIBUTORS OF MARYLAND&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;PRESTIGE BEVERAGE GROUP OF MD LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;PRESTIGE WINE IMPORTS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;PROXIMO SPIRITS INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;PUNTO VINO LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;PWSWN INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;QUINTESSENTIAL LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;RAPP CAPITAL LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;RED INK IMPORTS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;RED MOUNTAIN DISTILLING &amp; SPIRITS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;RED MOUNTAIN DISTILLING AND SPIRITS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;REGAL WINE IMPORTS INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;RELIABLE CHURCHILL LLLP&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;REMY COINTREAU USA&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;REPUBLIC NATIONAL DISTRIBUTING CO&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;REPUBLIC RESTORATIVES&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;RIGHT FORWARD LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;ROBERT GIRAUD&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;ROBERT KACHER SELECTIONS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;ROBERT OATLEY&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;ROBERT OATLEY VINEYARDS INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;ROOTS RUN DEEP LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;ROYAL WINE CORP&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;RSL HOLDINGS INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;RUSSIAN STANDARD VODKA (USA) INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;RUTHERFORD WINE COMPANY&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;RVWC LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SABLE RIDGE VINEYARD LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SAGAMORE WHISKEY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SALVETO IMPORTS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SAN ANTONIO WINERY INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SANGLIER SELECTIONS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SANTA MARGHERITA USA INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SAWM IMPORTS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SAZERAC CO&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SCHEID VINEYARDS CALIFORNIA INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SCHMITT SOHNE INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SCHUG CARNEROS ESTATE WINERY&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SCOPERTA IMPORTING COMPANY INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SERRALLES USA LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SIDNEY-FRANK IMPORTING CO&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SIERRA NEVADA BREWING CO&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SIMON N CELLARS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SINGHA NORTH AMERICA INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SLIGO MILL BREWING LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SMITH-ANDERSON ENTERPRISES INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SMT AQUISITIONS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SNR HOLDINGS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SOKOL BLOSSER LTD&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SOUTHERN GLAZERS WINE AND SPIRITS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SOUTHERN WINE &amp; SPIRITS OF MARYLAND&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SOVEREIGN BRANDS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SPADA ENTERPRISES INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SPAINS BEST BEERS INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SPLINTER GROUP NAPA LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;ST GEORGE SPIRITS INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;ST KILLIAN IMPORTING CO INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;ST RICE WINE INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;ST SUPERY INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;STARR HILL BREWERY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;STE MICHELLE WINE ESTATES&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;STEFANO INCORPORATED&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;STELLAR IMPORTING CO LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;STOLI GROUP (USA) LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SUBARASHII KUDAMONO CO INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SUGARLOAF MOUNTAIN SUNLIGHT VINEYARD LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SUGARLOAF MOUNTAIN VINEYARD LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SURVILLE ENTERPRISES CORP&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SUTTER HOME WINERY INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;SWEETWATER BREWING COMPANY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;TAP26MD LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;TAPWINES&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;TENTH HARVEST LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;TERRAPIN BEER COMPANY&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;TESTA WINES OF THE WORLD LTD&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;THE BROOKLYN BREWERY CORPORATION&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;THE COUNTRY VINTNER, LLC DBA WINEBOW&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;THE DOG BEVERAGE CO INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;THE EDRINGTON GROUP USA LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;THE HESS COLLECTION&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;THE RIVER WINE&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;THE SANDY BOTTOM ENTERPRISES LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;THE SPANISH WINE IMPORTERS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;THE TRITON COLLECTION INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;THE VINERY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;THE WINE GROUP&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;THE WINE SOURCE INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;THREE HENS LLC T/A TENTH HARVEST&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;THREE STARS BREWING COMPANY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;TI BEVERAGE GROUP LTD&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;TOBACCO BARN DISTILLERY&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;TRADEWINDS SPECIALTY IMPORTS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;TREANA WINERY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;TREASURY WINE ESTATES AMERICAS COMPANY&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;TREFETHEN VINEYARDS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;TRI-VIN IMPORTS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;TRICANA SHIPPERS &amp; IMPORT&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;TROEGS BREWING COMPANY&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;TRUE RESPITE BREWING COMPANY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;UNITED STATES BEVERAGE&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;UNITED STATES DISTILLED PRODUCTS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;Unknown&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;URUGUAY IMPORTS LTD&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;USA WINE IMPORTS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;USA WINE WEST LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;VERMONT HARD CIDER COMPANY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;VICTORY BREWING COMPANY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;VIGNOBLES LVDH USA INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;VIN DIVINO LTD&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;VINIFERA DISTRIBUTING OF MARYLAND INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;VINTAGE POINT LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;VINTAGE VIRGINIA APPLES&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;VINTAGE WINE ESTATES INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;VINTAGE WINES INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;VINTURE WINE COMPANY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;VINTUS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;VOLUBILIS IMPORTS INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;WAGNER WINE COMPANY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;WARSTEINER IMPORTERS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;WASHBURN WINE CO&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;WEIN-BAUER INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;WELL OILED WINE COMPANY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;WESTERN SPIRITS BEVERAGE COMPANY LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;WETTEN IMPORTERS INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;WHITE ROCK DISTILLERS INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;WI INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;WILLIAM GRANT AND SONS INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;WILLIAM HARRISON IMPORTS&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;WILLIAMS CORNER WINE&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;WILSON DANIELS LTD&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;WINE BRIDGE IMPORTS INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;WINEBOW INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;WINERY EXCHANGE INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;WITH MALUS AFORETHOUGHT LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;YOUNG WON TRADING INC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;YUENGLING BREWERY&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;Z WINE GALLERY IMPORTS LLC&quot;' />
+                  <groupfilter function='member' level='[none:SUPPLIER:nk]' member='&quot;ZURENA LLC&quot;' />
+                </groupfilter>
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1pf43y61igrkk51frkkld0cvy8a9].[none:SUPPLIER:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1pf43y61igrkk51frkkld0cvy8a9].[sum:RETAIL SALES:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.1pf43y61igrkk51frkkld0cvy8a9].[none:SUPPLIER:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='header'>
+            <format attr='height-header' value='52' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#eef1f3' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='size' value='1.3953038454055786' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='492' />
+                <format attr='maxwidth' value='492' />
+                <format attr='minheight' value='689' />
+                <format attr='maxheight' value='689' />
+                <format attr='aspect' value='0' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1pf43y61igrkk51frkkld0cvy8a9].[none:SUPPLIER:nk]</rows>
+        <cols>[federated.1pf43y61igrkk51frkkld0cvy8a9].[sum:RETAIL SALES:qk]</cols>
+      </table>
+      <simple-id uuid='{69942708-BE82-4EA7-835E-ED0A82F73469}' />
+    </worksheet>
+    <worksheet name='Sheet 2'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontsize='10'>MONTH WISE RETAIL SALES</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Warehouse_and_Retail_Sales (1)' name='federated.1pf43y61igrkk51frkkld0cvy8a9' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1pf43y61igrkk51frkkld0cvy8a9'>
+            <column caption='Month' datatype='integer' name='[MONTH]' role='dimension' type='quantitative' />
+            <column caption='Retail Sales' datatype='real' name='[RETAIL SALES]' role='measure' type='quantitative' />
+            <column-instance column='[MONTH]' derivation='None' name='[none:MONTH:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[RETAIL SALES]' derivation='Sum' name='[sum:RETAIL SALES:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <encoding attr='space' class='0' field='[federated.1pf43y61igrkk51frkkld0cvy8a9].[none:MONTH:qk]' field-type='quantitative' max='13' min='0' range-type='fixed' scope='cols' type='space' />
+            <encoding attr='space' class='0' field='[federated.1pf43y61igrkk51frkkld0cvy8a9].[sum:RETAIL SALES:qk]' field-type='quantitative' max='311891.28497566201' min='17429.218866286996' range-type='fixed' scope='rows' type='space' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#eef1f3' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='size' value='2.3756906986236572' />
+                <format attr='mark-color' value='#f28e2b' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1pf43y61igrkk51frkkld0cvy8a9].[sum:RETAIL SALES:qk]</rows>
+        <cols>[federated.1pf43y61igrkk51frkkld0cvy8a9].[none:MONTH:qk]</cols>
+      </table>
+      <simple-id uuid='{57FB2BAD-83F0-4DAE-83C8-69A52C438874}' />
+    </worksheet>
+    <worksheet name='Sheet 3'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontsize='10'>ITEAM TYPE WISE RETAIL SALES</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Warehouse_and_Retail_Sales (1)' name='federated.1pf43y61igrkk51frkkld0cvy8a9' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1pf43y61igrkk51frkkld0cvy8a9'>
+            <column caption='Item Type' datatype='string' name='[ITEM TYPE]' role='dimension' type='nominal' />
+            <column caption='Retail Sales' datatype='real' name='[RETAIL SALES]' role='measure' type='quantitative' />
+            <column-instance column='[ITEM TYPE]' derivation='None' name='[none:ITEM TYPE:nk]' pivot='key' type='nominal' />
+            <column-instance column='[RETAIL SALES]' derivation='Sum' name='[sum:RETAIL SALES:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1pf43y61igrkk51frkkld0cvy8a9].[none:ITEM TYPE:nk]'>
+            <groupfilter function='except' user:ui-domain='relevant' user:ui-enumeration='exclusive' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[none:ITEM TYPE:nk]' />
+              <groupfilter function='member' level='[none:ITEM TYPE:nk]' member='%null%' />
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.1pf43y61igrkk51frkkld0cvy8a9].[none:ITEM TYPE:nk]' direction='ASC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.1pf43y61igrkk51frkkld0cvy8a9].[sum:RETAIL SALES:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.1pf43y61igrkk51frkkld0cvy8a9].[none:ITEM TYPE:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='title'>
+            <format attr='background-color' value='#eef1f3' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1pf43y61igrkk51frkkld0cvy8a9].[none:ITEM TYPE:nk]</rows>
+        <cols>[federated.1pf43y61igrkk51frkkld0cvy8a9].[sum:RETAIL SALES:qk]</cols>
+      </table>
+      <simple-id uuid='{3B0AE550-FB77-4255-A1F6-E8638D2B6D13}' />
+    </worksheet>
+    <worksheet name='Sheet 4'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontsize='10'>MONTH WISE WAREHOUSE SALES</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Warehouse_and_Retail_Sales (1)' name='federated.1pf43y61igrkk51frkkld0cvy8a9' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1pf43y61igrkk51frkkld0cvy8a9'>
+            <column caption='Month' datatype='integer' name='[MONTH]' role='dimension' type='quantitative' />
+            <column caption='Warehouse Sales' datatype='real' name='[WAREHOUSE SALES]' role='measure' type='quantitative' />
+            <column-instance column='[MONTH]' derivation='None' name='[none:MONTH:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[WAREHOUSE SALES]' derivation='Sum' name='[sum:WAREHOUSE SALES:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='refline'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='gridline'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+            <format attr='stroke-size' scope='rows' value='0' />
+            <format attr='line-visibility' scope='rows' value='off' />
+          </style-rule>
+          <style-rule element='zeroline'>
+            <format attr='stroke-size' scope='cols' value='0' />
+            <format attr='line-visibility' scope='cols' value='off' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='background-color' value='#eef1f3' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='size' value='2.1546962261199951' />
+                <format attr='mark-color' value='#e15759' />
+                <format attr='mark-markers-mode' value='all' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1pf43y61igrkk51frkkld0cvy8a9].[sum:WAREHOUSE SALES:qk]</rows>
+        <cols>[federated.1pf43y61igrkk51frkkld0cvy8a9].[none:MONTH:qk]</cols>
+      </table>
+      <simple-id uuid='{84FD455B-E9E2-44B1-9983-AB601952738A}' />
+    </worksheet>
+    <worksheet name='Sheet 5'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontsize='10'>TOP 10 ITEAM DESCRIPTION WISE RETAIL SALES</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Warehouse_and_Retail_Sales (1)' name='federated.1pf43y61igrkk51frkkld0cvy8a9' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1pf43y61igrkk51frkkld0cvy8a9'>
+            <column caption='Item Description' datatype='string' name='[ITEM DESCRIPTION]' role='dimension' type='nominal' />
+            <column caption='Retail Sales' datatype='real' name='[RETAIL SALES]' role='measure' type='quantitative' />
+            <column-instance column='[ITEM DESCRIPTION]' derivation='None' name='[none:ITEM DESCRIPTION:nk]' pivot='key' type='nominal' />
+            <column-instance column='[RETAIL SALES]' derivation='Sum' name='[sum:RETAIL SALES:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.1pf43y61igrkk51frkkld0cvy8a9].[none:ITEM DESCRIPTION:nk]'>
+            <groupfilter count='10' end='top' function='end' units='records' user:ui-marker='end' user:ui-top-by-field='true'>
+              <groupfilter direction='DESC' expression='SUM([RETAIL SALES])' function='order' user:ui-marker='order'>
+                <groupfilter function='level-members' level='[none:ITEM DESCRIPTION:nk]' user:ui-manual-selection='true' user:ui-manual-selection-all-when-empty='true' user:ui-manual-selection-is-empty='true' user:ui-marker='enumerate' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <slices>
+            <column>[federated.1pf43y61igrkk51frkkld0cvy8a9].[none:ITEM DESCRIPTION:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='header'>
+            <format attr='height-header' value='17' />
+            <format attr='border-color' data-class='subtotal' scope='cols' value='#f28e2b' />
+            <format attr='border-style' data-class='subtotal' scope='cols' value='solid' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='border-color' data-class='subtotal' scope='cols' value='#f28e2b' />
+            <format attr='border-style' data-class='subtotal' scope='cols' value='solid' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='show-null-value-warning' value='false' />
+          </style-rule>
+          <style-rule element='caption'>
+            <format attr='background-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='title'>
+            <format attr='border-width' value='0' />
+            <format attr='border-style' value='none' />
+            <format attr='background-color' value='#eef1f3' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <style>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='620' />
+                <format attr='maxwidth' value='620' />
+                <format attr='minheight' value='174' />
+                <format attr='maxheight' value='174' />
+                <format attr='aspect' value='0' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.1pf43y61igrkk51frkkld0cvy8a9].[none:ITEM DESCRIPTION:nk]</rows>
+        <cols>[federated.1pf43y61igrkk51frkkld0cvy8a9].[sum:RETAIL SALES:qk]</cols>
+      </table>
+      <simple-id uuid='{DF035DE9-E7EE-45A2-A8C9-6BEC10F128EE}' />
+    </worksheet>
+    <worksheet name='Sheet 6'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true'>Æ                  </run>
+            <run bold='true' fontsize='9'> RETAIL SALES</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='Warehouse_and_Retail_Sales (1)' name='federated.1pf43y61igrkk51frkkld0cvy8a9' />
+          </datasources>
+          <datasource-dependencies datasource='federated.1pf43y61igrkk51frkkld0cvy8a9'>
+            <column caption='Retail Sales' datatype='real' name='[RETAIL SALES]' role='measure' type='quantitative' />
+            <column-instance column='[RETAIL SALES]' derivation='Sum' name='[sum:RETAIL SALES:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='cell'>
+            <format attr='width' value='143' />
+            <format attr='text-align' data-class='subtotal' scope='cols' value='center' />
+            <format attr='wrap' data-class='subtotal' scope='cols' value='off' />
+            <format attr='text-orientation' data-class='subtotal' scope='cols' value='0' />
+            <format attr='vertical-align' data-class='subtotal' scope='cols' value='center' />
+            <format attr='border-color' scope='cols' value='#f28e2b' />
+            <format attr='border-width' scope='cols' value='0' />
+            <format attr='border-style' scope='cols' value='none' />
+            <format attr='color' value='#e15759' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='border-width' scope='cols' value='0' />
+            <format attr='border-style' scope='cols' value='none' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='text-align' scope='cols' value='center' />
+          </style-rule>
+          <style-rule element='pane'>
+            <format attr='border-width' scope='cols' value='0' />
+            <format attr='border-style' scope='cols' value='none' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <text column='[federated.1pf43y61igrkk51frkkld0cvy8a9].[sum:RETAIL SALES:qk]' />
+            </encodings>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='size' value='1.7251380681991577' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minwidth' value='-1' />
+                <format attr='maxwidth' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+      </table>
+      <simple-id uuid='{C6C278A6-3F0D-45C6-A0F5-1C546587C9C2}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style />
+      <size sizing-mode='automatic' />
+      <zones>
+        <zone h='33585' id='3' name='Sheet 1' w='45235' x='53936' y='23974' />
+        <zone h='39633' id='4' name='Sheet 2' w='33541' x='32987' y='59179' />
+        <zone h='39957' id='5' name='Sheet 3' w='31254' x='416' y='58855' />
+        <zone h='39417' id='6' name='Sheet 4' w='31947' x='67221' y='59503' />
+        <zone h='33261' id='7' name='Sheet 5' w='52945' x='485' y='24082'>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <_.fcp.DashboardRoundedCorners.true...format attr='corner-radius' value='8' />
+          </zone-style>
+        </zone>
+        <zone h='16307' id='8' name='Sheet 6' w='27304' x='5336' y='972' />
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='1600' minheight='1600' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='10' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98272' id='9' param='vert' type-v2='layout-flow' w='99002' x='499' y='864'>
+                <zone fixed-size='130' h='16307' id='8' is-fixed='true' name='Sheet 6' w='27304' x='5336' y='972'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='268' h='33585' id='3' is-fixed='true' name='Sheet 1' w='45235' x='53936' y='23974'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='266' h='33261' id='7' is-fixed='true' name='Sheet 5' w='52945' x='485' y='24082'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <_.fcp.DashboardRoundedCorners.true...format attr='corner-radius' value='8' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='39957' id='5' is-fixed='true' name='Sheet 3' w='31254' x='416' y='58855'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='39633' id='4' is-fixed='true' name='Sheet 2' w='33541' x='32987' y='59179'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='39417' id='6' is-fixed='true' name='Sheet 4' w='31947' x='67221' y='59503'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{12E29ACA-0BCE-4A12-9D2F-1E93CD44C351}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.5' source-height='44'>
+    <window class='worksheet' name='Sheet 1'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='fit-height' />
+      </viewpoint>
+      <simple-id uuid='{CC4BC2BE-51EE-4843-9DAD-2F184059229B}' />
+    </window>
+    <window class='worksheet' name='Sheet 2'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{A791D954-296D-4A50-8AD7-D096A17B64CF}' />
+    </window>
+    <window class='worksheet' name='Sheet 3'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='fit-height' />
+      </viewpoint>
+      <simple-id uuid='{C42FF2A2-0E7B-44F1-BF1F-C213C0CAEA45}' />
+    </window>
+    <window class='worksheet' name='Sheet 4'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{A192B291-8109-4D43-B3C6-6E26979A6318}' />
+    </window>
+    <window class='worksheet' name='Sheet 5'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card mode='typeinlist' param='[federated.1pf43y61igrkk51frkkld0cvy8a9].[none:ITEM DESCRIPTION:nk]' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='fit-height' />
+      </viewpoint>
+      <simple-id uuid='{A75D852C-2511-4A04-81E9-0664FE96C89D}' />
+    </window>
+    <window class='dashboard' maximized='true' name='Dashboard 1'>
+      <viewpoints>
+        <viewpoint name='Sheet 1'>
+          <zoom type='fit-height' />
+        </viewpoint>
+        <viewpoint name='Sheet 2'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 3'>
+          <zoom type='fit-height' />
+        </viewpoint>
+        <viewpoint name='Sheet 4'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='Sheet 5'>
+          <zoom type='fit-height' />
+        </viewpoint>
+        <viewpoint name='Sheet 6' />
+      </viewpoints>
+      <active id='8' />
+      <simple-id uuid='{5BEE81AB-832C-4F8C-8DE7-56A71B775A7C}' />
+    </window>
+    <window class='worksheet' name='Sheet 6'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='30'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{4E31B6DA-3B6E-49A6-88D2-1B967BF127CA}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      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
+    </thumbnail>
+  </thumbnails>
+</workbook>
